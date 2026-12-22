@@ -1,0 +1,1682 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	MapName = "de_dust2"
+	WorkshopSubmissionID = ""
+	ScreenText = 
+	{
+	}
+	MapAnnotationNode0 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "6bfe2c7c-aaa1-4ea9-aa15-4c9fcbaa07ff"
+		SubType = "main"
+		Position = [ -857.5, -738.4, 122.1 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋０"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode1 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "f6d26ced-1c70-4d32-bed8-e10ff95a93fe"
+		SubType = "aim_target"
+		Position = [ -857.1604, -737.3523, 122.7868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "6bfe2c7c-aaa1-4ea9-aa15-4c9fcbaa07ff"
+	}
+	MapAnnotationNode2 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "3d267b75-e5d1-4508-acec-b37088591165"
+		SubType = "main"
+		Position = [ -1181.0, -754.0, 120.2 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋Ｆ１０"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode3 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "06624013-05f9-48d2-86c2-edd9e104dca8"
+		SubType = "aim_target"
+		Position = [ -1180.6604, -752.9523, 120.8868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "3d267b75-e5d1-4508-acec-b37088591165"
+	}
+	MapAnnotationNode4 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "f5e45c1c-9c9c-4493-b5ae-a6785f2b95ba"
+		SubType = "main"
+		Position = [ -1141.0, -808.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋Ｆ９"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode5 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "59e393ba-d68e-4fd3-9525-8884867fa87d"
+		SubType = "aim_target"
+		Position = [ -1140.6604, -806.9523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "f5e45c1c-9c9c-4493-b5ae-a6785f2b95ba"
+	}
+	MapAnnotationNode6 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "a2c4a372-5c69-469c-af84-d4bef964d784"
+		SubType = "main"
+		Position = [ -1076.0, -843.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋Ｆ８"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode7 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "4b2803e3-3ed7-4fe5-b2e6-db8003b48dbf"
+		SubType = "aim_target"
+		Position = [ -1075.6604, -841.9523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "a2c4a372-5c69-469c-af84-d4bef964d784"
+	}
+	MapAnnotationNode8 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "484d0019-4d40-4093-a447-9ce52d800726"
+		SubType = "main"
+		Position = [ -1015.0, -808.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋Ｆ１２"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode9 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "a12a79ea-31d6-4e56-8658-94571b825273"
+		SubType = "aim_target"
+		Position = [ -1014.6604, -806.9523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "484d0019-4d40-4093-a447-9ce52d800726"
+	}
+	MapAnnotationNode10 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "d1158abf-6c73-4bc5-9e8a-378151e82668"
+		SubType = "main"
+		Position = [ -980.0, -754.0, 120.2 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋Ｆ１１"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode11 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "be862279-c271-4606-aba7-d969fdb0a608"
+		SubType = "aim_target"
+		Position = [ -979.6604, -752.9523, 120.8868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "d1158abf-6c73-4bc5-9e8a-378151e82668"
+	}
+	MapAnnotationNode12 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "9f7c95a8-b383-4de4-86ac-1f5e3adee9a5"
+		SubType = "main"
+		Position = [ -822.4, -795.6, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋９"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode13 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "0af21476-7417-4a00-82aa-70f451e70fa6"
+		SubType = "aim_target"
+		Position = [ -822.0604, -794.5523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "9f7c95a8-b383-4de4-86ac-1f5e3adee9a5"
+	}
+	MapAnnotationNode14 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "735a983d-c017-45d0-8497-138222d1d5fc"
+		SubType = "main"
+		Position = [ -760.7, -836.2, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋８"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode15 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "032010e2-846b-451e-a99f-f487fba17c20"
+		SubType = "aim_target"
+		Position = [ -760.3604, -835.1523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "735a983d-c017-45d0-8497-138222d1d5fc"
+	}
+	MapAnnotationNode16 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "eb6f5423-0994-4e69-a529-68f4b3acd69c"
+		SubType = "main"
+		Position = [ -696.8, -806.6, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋７"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode17 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "2252aca3-f154-4ff8-b324-a70e04967c76"
+		SubType = "aim_target"
+		Position = [ -696.4604, -805.5523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "eb6f5423-0994-4e69-a529-68f4b3acd69c"
+	}
+	MapAnnotationNode18 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "316fd362-95ae-475d-b9f6-91f54499ff47"
+		SubType = "main"
+		Position = [ -657.3, -755.9, 119.9 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋６"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode19 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "2d9fd64c-4b46-4043-8f3b-70188b3f2086"
+		SubType = "aim_target"
+		Position = [ -656.9604, -754.8523, 120.5868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "316fd362-95ae-475d-b9f6-91f54499ff47"
+	}
+	MapAnnotationNode20 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "5c260af2-913b-4c60-9faa-eac6fad84558"
+		SubType = "main"
+		Position = [ -533.0, -754.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋５"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode21 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "43d42f58-98a8-4cb3-a829-deda95ec59c7"
+		SubType = "aim_target"
+		Position = [ -532.6604, -752.9523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "5c260af2-913b-4c60-9faa-eac6fad84558"
+	}
+	MapAnnotationNode22 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "3d4254fd-bb47-4c96-82a6-bfb631296367"
+		SubType = "main"
+		Position = [ -493.0, -808.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋４"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode23 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "9c86131e-18b0-40dd-a671-41d00395f8fc"
+		SubType = "aim_target"
+		Position = [ -492.6604, -806.9523, 120.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "3d4254fd-bb47-4c96-82a6-bfb631296367"
+	}
+	MapAnnotationNode24 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "e499045a-ede8-4f6a-95ef-e5fac75fd778"
+		SubType = "main"
+		Position = [ -428.0, -843.0, 112.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋３"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode25 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "a2b5ea9c-b47a-4381-8fba-af3d5a863651"
+		SubType = "aim_target"
+		Position = [ -427.6604, -841.9523, 112.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "e499045a-ede8-4f6a-95ef-e5fac75fd778"
+	}
+	MapAnnotationNode26 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "4cf05065-4074-4698-ba81-41f5041d2c3e"
+		SubType = "main"
+		Position = [ -367.0, -808.0, 108.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋２"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode27 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "68e14ef9-2653-4d27-b2a5-881c5617c6d6"
+		SubType = "aim_target"
+		Position = [ -366.6604, -806.9523, 108.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "4cf05065-4074-4698-ba81-41f5041d2c3e"
+	}
+	MapAnnotationNode28 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "2d20a56d-a0a4-4b54-91aa-c270631e87ec"
+		SubType = "main"
+		Position = [ -332.0, -754.0, 102.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋１"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode29 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "319894b2-4bd8-4d73-a753-bdfcd23af1d3"
+		SubType = "aim_target"
+		Position = [ -331.6604, -752.9523, 102.6868 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "2d20a56d-a0a4-4b54-91aa-c270631e87ec"
+	}
+	MapAnnotationNode30 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "69b1bf04-7837-4a95-9488-321926cadaa9"
+		SubType = "main"
+		Position = [ 182.2, 2439.0, -121.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋２"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode31 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "ceb92200-2474-41e2-a946-4a7c881159b1"
+		SubType = "aim_target"
+		Position = [ 182.5396, 2440.0477, -120.3132 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "69b1bf04-7837-4a95-9488-321926cadaa9"
+	}
+	MapAnnotationNode32 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "cdaf3dbb-fcfb-42e4-8b75-e761e4f95fa9"
+		SubType = "main"
+		Position = [ 258.2, 2480.6, -121.1 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 0, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋３"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode33 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "519d2c71-eec0-4e69-aeda-c4c01f49e8cc"
+		SubType = "aim_target"
+		Position = [ 258.5396, 2481.6477, -120.4132 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "cdaf3dbb-fcfb-42e4-8b75-e761e4f95fa9"
+	}
+	MapAnnotationNode34 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "dda085cf-f8cd-4ec7-b4c8-639f3f367e2e"
+		SubType = "main"
+		Position = [ 334.4, 2433.7, -120.4 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 0, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋４"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode35 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "47eb7be0-79c3-411b-ad90-2ac4e2a90899"
+		SubType = "aim_target"
+		Position = [ 334.7396, 2434.7477, -119.7132 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "dda085cf-f8cd-4ec7-b4c8-639f3f367e2e"
+	}
+	MapAnnotationNode36 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "8a589962-a766-4b6b-9325-7fb4a6c9ab91"
+		SubType = "main"
+		Position = [ 160.1, 2369.7, -119.9 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋１"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode37 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "05c6d110-eddb-42b1-9d45-4bbd06fec6e3"
+		SubType = "aim_target"
+		Position = [ 160.4396, 2370.7477, -119.2132 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "8a589962-a766-4b6b-9325-7fb4a6c9ab91"
+	}
+	MapAnnotationNode38 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "ed5030e6-ae5f-4e95-84a6-0484508eb5fa"
+		SubType = "main"
+		Position = [ 351.4, 2352.9, -120.5 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 40.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "Ｑ＋５"
+			FontSize = 120
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = "⬇"
+			FontSize = 170
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode39 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "ddfe81e6-a158-4ac7-9df6-1585e4ac4d4c"
+		SubType = "aim_target"
+		Position = [ 351.7396, 2353.9477, -119.8132 ]
+		Angles = [ 89.0, 72.0425, 0.0 ]
+		VisiblePfx = true
+		TextPositionOffset = [ 0.0, 0.0, -10.0 ]
+		TextFacePlayer = false
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		MasterNodeId = "ed5030e6-ae5f-4e95-84a6-0484508eb5fa"
+	}
+	MapAnnotationNode40 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "d07fa646-9b90-4737-882f-252510d8ccbf"
+		SubType = "main"
+		Position = [ 258.2, 2480.6, -121.1 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 0, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＬＯＮＧ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode41 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "f27c335a-6bee-4d19-be9f-edcb561d9888"
+		SubType = "main"
+		Position = [ 334.4, 2433.7, -120.4 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 0, 255, 255 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＬＯＮＧ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode42 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "25a9472d-8210-48c1-920f-3f7bba26bbf0"
+		SubType = "main"
+		Position = [ -332.0, -754.0, 102.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode43 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "0159d47d-c252-42c5-a497-c5d5d50ffab0"
+		SubType = "main"
+		Position = [ -1076.0, -843.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode44 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "1bb88bf1-e572-4c0b-ba3d-0b6413e98084"
+		SubType = "main"
+		Position = [ -1141.0, -808.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode45 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "b6ee089c-7f58-4c6e-8cb3-08fff83bb1c4"
+		SubType = "main"
+		Position = [ -367.0, -808.0, 108.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode46 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "d4a15b98-cc67-4adb-996b-f4eb8cd10039"
+		SubType = "main"
+		Position = [ -428.0, -843.0, 112.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode47 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "b5be96e9-d3ee-4db2-997d-6d63ab379c14"
+		SubType = "main"
+		Position = [ -493.0, -808.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode48 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "5a7d56ba-1f7d-4c77-a152-e44a303cd76d"
+		SubType = "main"
+		Position = [ -533.0, -754.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＭＩＤ　ＤＯＯＲＳ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode49 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "43949815-6777-46ae-9b69-8ccf6db102f3"
+		SubType = "main"
+		Position = [ -533.0, -754.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 99.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＲＵＮ　＋　ＪＵＭＰＴＨＲＯＷ］　ＬＯＮＧ　ＣＯＲＮＥＲ　ＦＵＮＤＯ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode50 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "5ce21f54-f764-4dc9-a600-fd3d55e27927"
+		SubType = "main"
+		Position = [ -533.0, -754.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 107.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［Ｗ　＋　ＪＵＭＰＴＨＲＯＷ］　ＣＯＲＮＥＲ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode51 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "21560778-15eb-40f4-8ec4-8860bdaa42ab"
+		SubType = "main"
+		Position = [ -696.8, -806.6, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 115.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＬＯＮＧ　ＣＯＲＮＥＲ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode52 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "8ea80f4b-f817-4445-a2de-55c55fcbf919"
+		SubType = "main"
+		Position = [ -493.0, -808.0, 120.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 107.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＬＯＮＧ　ＣＯＲＮＥＲ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+	MapAnnotationNode53 = 
+	{
+		Enabled = true
+		Type = "spot"
+		Id = "a85aebc7-b114-4460-9f9d-662ba5a69d86"
+		SubType = "main"
+		Position = [ -428.0, -843.0, 112.0 ]
+		Angles = [ 0.0, 88.79596, 0.0 ]
+		VisiblePfx = false
+		Color = [ 255, 230, 0 ]
+		TextPositionOffset = [ 0.0, 0.0, 107.0 ]
+		TextFacePlayer = true
+		TextHorizontalAlign = "center"
+		RevealOnSuccess = false
+		Title = 
+		{
+			Text = "［ＪＵＭＰＴＨＲＯＷ］　ＬＯＮＧ　ＣＯＲＮＥＲ"
+			FontSize = 60
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+		Desc = 
+		{
+			Text = ""
+			FontSize = 75
+			FadeInDist = 100000.0
+			FadeOutDist = -1.0
+			ShowBackground = true
+		}
+	}
+}
